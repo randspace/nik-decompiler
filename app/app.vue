@@ -28,7 +28,7 @@ const links = [
       Data kode wilayah: Kepmendagri No. 300.2.2-2138 Tahun 2025 via
       <a href="https://github.com/cahyadsn/wilayah" rel="noopener">cahyadsn/wilayah</a>.
       Struktur NIK: <a href="https://dukcapil.klaten.go.id/arti-16-digit-nomor-induk-kependudukan-nik" rel="noopener">Disdukcapil Klaten</a>.
-      <a href="https://github.com/randspace0/nik-decompiler" rel="noopener">Source code</a>.
+      <a href="https://github.com/randspace/nik-decompiler" rel="noopener">Source code</a>.
     </p>
   </footer>
 </template>
